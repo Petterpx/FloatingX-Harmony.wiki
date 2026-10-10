@@ -14,7 +14,7 @@
 
 工厂同步验证；首次 `show()` 才开始窗口创建和系统权限检查。app / system tag 共用命名空间，重复同步抛 `DUPLICATE_TAG`。scope 无 tag。
 
-完整示例见[快速开始](https://github.com/Petterpx/FloatingX-Harmony/wiki/快速开始)、[应用内浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/应用内浮窗)、[系统浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/系统浮窗)。
+完整示例见[快速开始](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)、[应用内浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E5%BA%94%E7%94%A8%E5%86%85%E6%B5%AE%E7%AA%97)、[系统浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E7%B3%BB%E7%BB%9F%E6%B5%AE%E7%AA%97)。
 
 ## 控制器
 
@@ -93,10 +93,10 @@
 ## 内容、配置与宿主
 
 - `new FxContent<T>(builder: WrappedBuilder<[T]>, params: T, size: FxSize)`；使用 `wrapBuilder` 包装带参数的 Builder，初始宽高必须为正。
-- `new FxConfig(options?: FxConfigOptions)`、`config.copy()`；详见[配置与交互](https://github.com/Petterpx/FloatingX-Harmony/wiki/配置与交互)。
+- `new FxConfig(options?: FxConfigOptions)`、`config.copy()`；详见[配置与交互](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E9%85%8D%E7%BD%AE%E4%B8%8E%E4%BA%A4%E4%BA%92)。
 - `FloatingXHost({ control, host })`：局部控制器的组件宿主，具有明确布局范围。
 - `FxWindowHost.create(stage, valid?)`：返回 `Promise<FxWindowHost>`；在 loadContent 完成后创建，guard 默认始终有效。
 - `host.isValid()`、`host.isForeground()`、`host.getPage()`、`host.setPage(name)`、`host.dispose()`：应用内 Host 生命周期与页面管理。
-- `FxPreferencesStorage(context, name?)`、`FxMemoryStorage`、`FxStorage`：详见[位置存储](https://github.com/Petterpx/FloatingX-Harmony/wiki/位置存储)。
+- `FxPreferencesStorage(context, name?)`、`FxMemoryStorage`、`FxStorage`：详见[位置存储](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E4%BD%8D%E7%BD%AE%E5%AD%98%E5%82%A8)。
 
-库提供的公开几何类型包括 `FxPoint`、`FxSize`、`FxInsets`、`FxPositionRecord`；枚举和默认值见[配置与交互](https://github.com/Petterpx/FloatingX-Harmony/wiki/配置与交互)。
+库提供的公开几何类型包括 `FxPoint`、`FxSize`、`FxInsets`、`FxPositionRecord`；枚举和默认值见[配置与交互](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E9%85%8D%E7%BD%AE%E4%B8%8E%E4%BA%A4%E4%BA%92)。

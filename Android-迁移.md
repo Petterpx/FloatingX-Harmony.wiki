@@ -43,7 +43,7 @@ Android 的授权申请 / 设置跳转流程不能直接迁移。HarmonyOS `SYST
 
 默认权限 / 能力失败拒绝；只有显式 `fallback: { host }` 才尝试应用内降级，事件提供 `actualScope` 和失败原因。模拟器通过不代表普通商业手机 / 平板可以获授系统权限。
 
-API 12 没有公开原生 hide 接口，system `hide()` 保留透明窗口并关闭触摸 / 焦点，`cancel()` 才销毁。跨应用透传与残留效果需目标设备确认。完整要求见[系统浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/系统浮窗)。
+API 12 没有公开原生 hide 接口，system `hide()` 保留透明窗口并关闭触摸 / 焦点，`cancel()` 才销毁。跨应用透传与残留效果需目标设备确认。完整要求见[系统浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E7%B3%BB%E7%BB%9F%E6%B5%AE%E7%AA%97)。
 
 ## 配置与存储差异
 
@@ -53,6 +53,6 @@ HarmonyOS 当前提供九宫格初始定位、六种吸附方向、半隐藏、�
 
 ## 迁移路径
 
-先使用[快速开始](https://github.com/Petterpx/FloatingX-Harmony/wiki/快速开始)接入最小局部页面，再按需要选择[应用内浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/应用内浮窗)或[系统浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/系统浮窗)。默认值和方法名以[配置与交互](https://github.com/Petterpx/FloatingX-Harmony/wiki/配置与交互)与[API 速查](https://github.com/Petterpx/FloatingX-Harmony/wiki/API-速查)为准。
+先使用[快速开始](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)接入最小局部页面，再按需要选择[应用内浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E5%BA%94%E7%94%A8%E5%86%85%E6%B5%AE%E7%AA%97)或[系统浮窗](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E7%B3%BB%E7%BB%9F%E6%B5%AE%E7%AA%97)。默认值和方法名以[配置与交互](https://github.com/Petterpx/FloatingX-Harmony/wiki/%E9%85%8D%E7%BD%AE%E4%B8%8E%E4%BA%A4%E4%BA%92)与[API 速查](https://github.com/Petterpx/FloatingX-Harmony/wiki/API-%E9%80%9F%E6%9F%A5)为准。
 
 完整示例：[ScopeDemo](https://github.com/Petterpx/FloatingX-Harmony/blob/main/entry/src/main/ets/pages/ScopeDemo.ets)、[AppDemo](https://github.com/Petterpx/FloatingX-Harmony/blob/main/entry/src/main/ets/pages/AppDemo.ets)、[SystemDemo](https://github.com/Petterpx/FloatingX-Harmony/blob/main/entry/src/main/ets/pages/SystemDemo.ets)、[DemoOwner](https://github.com/Petterpx/FloatingX-Harmony/blob/main/entry/src/main/ets/entryability/DemoOwner.ets)。
